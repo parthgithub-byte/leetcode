@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/parthgithub-byte/leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/parthgithub-byte/leetcode/tree/master/0053-maximum-subarray) |
 | [0410-split-array-largest-sum](https://github.com/parthgithub-byte/leetcode/tree/master/0410-split-array-largest-sum) |
+| [0509-fibonacci-number](https://github.com/parthgithub-byte/leetcode/tree/master/0509-fibonacci-number) |
 ## Stack
 |  |
 | ------- |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/parthgithub-byte/leetcode/tree/master/0189-rotate-array) |
 | [0227-basic-calculator-ii](https://github.com/parthgithub-byte/leetcode/tree/master/0227-basic-calculator-ii) |
 | [0415-add-strings](https://github.com/parthgithub-byte/leetcode/tree/master/0415-add-strings) |
+| [0509-fibonacci-number](https://github.com/parthgithub-byte/leetcode/tree/master/0509-fibonacci-number) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/parthgithub-byte/leetcode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 ## Two Pointers
 |  |
@@ -188,4 +190,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/parthgithub-byte/leetcode/tree/master/0050-powx-n) |
+| [0509-fibonacci-number](https://github.com/parthgithub-byte/leetcode/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/parthgithub-byte/leetcode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
