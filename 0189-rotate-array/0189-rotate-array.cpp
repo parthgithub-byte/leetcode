@@ -1,24 +1,20 @@
 class Solution {
 public:
-void rotate(vector<int>& nums, int k) {
-        int start =0, end=nums.size()-1;
-        while (start<end){
-            swap(nums[start], nums[end]);
-            start++;
-            end--;
+    void rotation(vector<int>& nums, int start, int end) {
+        if (start >= end) {
+            return;
         }
 
-        k = k%(nums.size());
-        start = 0; end = k-1;
-        while (start<end){
-            swap(nums[start], nums[end]);
-            start++; end--;
-        }
+        swap(nums[start], nums[end]);
+        rotation(nums, start + 1, end - 1);
+    }
 
-        start = k; end = nums.size()-1;
-        while (start<end){
-            swap(nums[start], nums[end]);
-            start++; end--;
-        }
+    void rotate(vector<int>& nums, int k) {
+        int n = nums.size();
+        k = k % (nums.size());
+
+        rotation(nums, 0, n-1);
+        rotation(nums, 0, k-1);
+        rotation(nums, k, n-1);
     }
 };
