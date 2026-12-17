@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/parthgithub-byte/leetcode/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/parthgithub-byte/leetcode/tree/master/2395-find-subarrays-with-equal-sum) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/parthgithub-byte/leetcode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
+| [3392-count-subarrays-of-length-three-with-a-condition](https://github.com/parthgithub-byte/leetcode/tree/master/3392-count-subarrays-of-length-three-with-a-condition) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/parthgithub-byte/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Math
 |  |
