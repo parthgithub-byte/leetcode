@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/parthgithub-byte/leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/parthgithub-byte/leetcode/tree/master/0125-valid-palindrome) |
 | [0227-basic-calculator-ii](https://github.com/parthgithub-byte/leetcode/tree/master/0227-basic-calculator-ii) |
+| [0242-valid-anagram](https://github.com/parthgithub-byte/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/parthgithub-byte/leetcode/tree/master/0344-reverse-string) |
 | [0402-remove-k-digits](https://github.com/parthgithub-byte/leetcode/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/parthgithub-byte/leetcode/tree/master/0409-longest-palindrome) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/parthgithub-byte/leetcode/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/parthgithub-byte/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/parthgithub-byte/leetcode/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/parthgithub-byte/leetcode/tree/master/0242-valid-anagram) |
 | [0409-longest-palindrome](https://github.com/parthgithub-byte/leetcode/tree/master/0409-longest-palindrome) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/parthgithub-byte/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/parthgithub-byte/leetcode/tree/master/2395-find-subarrays-with-equal-sum) |
@@ -159,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/parthgithub-byte/leetcode/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/parthgithub-byte/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/parthgithub-byte/leetcode/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/parthgithub-byte/leetcode/tree/master/0242-valid-anagram) |
 | [0414-third-maximum-number](https://github.com/parthgithub-byte/leetcode/tree/master/0414-third-maximum-number) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/parthgithub-byte/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [1859-sorting-the-sentence](https://github.com/parthgithub-byte/leetcode/tree/master/1859-sorting-the-sentence) |
