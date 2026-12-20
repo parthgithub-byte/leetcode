@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/parthgithub-byte/leetcode/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/parthgithub-byte/leetcode/tree/master/0283-move-zeroes) |
 | [0410-split-array-largest-sum](https://github.com/parthgithub-byte/leetcode/tree/master/0410-split-array-largest-sum) |
+| [0414-third-maximum-number](https://github.com/parthgithub-byte/leetcode/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/parthgithub-byte/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/parthgithub-byte/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/parthgithub-byte/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/parthgithub-byte/leetcode/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/parthgithub-byte/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/parthgithub-byte/leetcode/tree/master/0229-majority-element-ii) |
+| [0414-third-maximum-number](https://github.com/parthgithub-byte/leetcode/tree/master/0414-third-maximum-number) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/parthgithub-byte/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [1859-sorting-the-sentence](https://github.com/parthgithub-byte/leetcode/tree/master/1859-sorting-the-sentence) |
 | [2785-sort-vowels-in-a-string](https://github.com/parthgithub-byte/leetcode/tree/master/2785-sort-vowels-in-a-string) |
