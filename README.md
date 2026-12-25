@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/parthgithub-byte/leetcode/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/parthgithub-byte/leetcode/tree/master/0509-fibonacci-number) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/parthgithub-byte/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2165-smallest-value-of-the-rearranged-number](https://github.com/parthgithub-byte/leetcode/tree/master/2165-smallest-value-of-the-rearranged-number) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/parthgithub-byte/leetcode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/parthgithub-byte/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/parthgithub-byte/leetcode/tree/master/0414-third-maximum-number) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/parthgithub-byte/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [1859-sorting-the-sentence](https://github.com/parthgithub-byte/leetcode/tree/master/1859-sorting-the-sentence) |
+| [2165-smallest-value-of-the-rearranged-number](https://github.com/parthgithub-byte/leetcode/tree/master/2165-smallest-value-of-the-rearranged-number) |
 | [2785-sort-vowels-in-a-string](https://github.com/parthgithub-byte/leetcode/tree/master/2785-sort-vowels-in-a-string) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/parthgithub-byte/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String Matching
