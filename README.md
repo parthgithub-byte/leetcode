@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0532-k-diff-pairs-in-an-array](https://github.com/parthgithub-byte/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/parthgithub-byte/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/parthgithub-byte/leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1200-minimum-absolute-difference](https://github.com/parthgithub-byte/leetcode/tree/master/1200-minimum-absolute-difference) |
 | [1441-build-an-array-with-stack-operations](https://github.com/parthgithub-byte/leetcode/tree/master/1441-build-an-array-with-stack-operations) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/parthgithub-byte/leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/parthgithub-byte/leetcode/tree/master/1539-kth-missing-positive-number) |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/parthgithub-byte/leetcode/tree/master/0242-valid-anagram) |
 | [0414-third-maximum-number](https://github.com/parthgithub-byte/leetcode/tree/master/0414-third-maximum-number) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/parthgithub-byte/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
+| [1200-minimum-absolute-difference](https://github.com/parthgithub-byte/leetcode/tree/master/1200-minimum-absolute-difference) |
 | [1859-sorting-the-sentence](https://github.com/parthgithub-byte/leetcode/tree/master/1859-sorting-the-sentence) |
 | [2165-smallest-value-of-the-rearranged-number](https://github.com/parthgithub-byte/leetcode/tree/master/2165-smallest-value-of-the-rearranged-number) |
 | [2785-sort-vowels-in-a-string](https://github.com/parthgithub-byte/leetcode/tree/master/2785-sort-vowels-in-a-string) |
