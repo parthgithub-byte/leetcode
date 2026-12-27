@@ -18,8 +18,8 @@ public:
         for (auto it: mp1){
             int ch = it.first;
 
-            vector<int>v1 = it.second;
-            vector<int>v2 = mp2[ch];
+            vector<int>&v1 = it.second;
+            vector<int>&v2 = mp2[ch];
 
             for (int j=0; j<v1.size(); j++){
                 total+=abs(v1[j]-v2[j]);
